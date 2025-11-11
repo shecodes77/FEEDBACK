@@ -1,0 +1,45 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+<link rel="stylesheet" href="feeds.css"
+</HEAD>
+<BODY>
+<h1> FEEDBACK PAGE<h1>
+<P>We would like to kindly ask your <br>
+response on the service you received<br>
+as your honest feedback will not only<br>
+encourage us to do better but also help us<br> 
+improvise what needs to be improvised<br>
+for the future.</P>
+
+<script src="feedss.js"></script>
+
+<form>
+first name:<br>
+<input type="text" name="first name"><br>
+
+last name:<br>
+<input type="text" name="last name"><br>
+
+email:<br>
+<input type="text" name="email "><br>
+</form>
+
+<button id="submitButton">SUBMIT</button>
+
+<script>
+function submitForm() {
+
+    alert("Thank you!");
+}
+
+document.getElementById('submitButton').addEventListener('click', function(event) {
+    event.preventDefault(); 
+    submitForm(); 
+});
+</script>
+
+
+
+</BODY>
+</HTML>
